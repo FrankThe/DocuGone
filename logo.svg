@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">DocuGone</title>
+  <desc id="desc">DocuGone. Don’t put up with SaaS-holes.</desc>
+  <g transform="translate(8 10)">
+    <path d="M125 42h105c48 0 86 38 86 86v78c0 45-36 81-81 81h-110z" fill="#ff3d49"/>
+    <path d="M36 104h122l34 34v125a12 12 0 0 1-12 12H36a12 12 0 0 1-12-12V116a12 12 0 0 1 12-12z" fill="#4210ed"/>
+    <path d="M88 104h71l33 34v88H88z" fill="#050505"/>
+  </g>
+  <g fill="#050505" font-family="Arial, Helvetica, sans-serif">
+    <text x="326" y="220" font-size="134" font-weight="600" letter-spacing="-5">DocuGone</text>
+    <text x="328" y="278" font-size="47" font-weight="400" letter-spacing="-1.2">Don’t put up with SaaS-holes</text>
+  </g>
+</svg>
